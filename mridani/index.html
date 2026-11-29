@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiteStreet | Street Food, Your Way</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">B.</span> bite<span>street</span></a>
+    <nav>
+      <a href="#discover">Discover</a>
+      <a href="#dishes">Our food</a>
+      <a href="#story">Our story</a>
+    </nav>
+    <a class="header-order" href="#dishes">Order now <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="discover">
+      <div class="hero-copy">
+        <p class="kicker">GOOD FOOD. NO BIG DEAL.</p>
+        <h1>Your city.<br><em>Your cravings.</em></h1>
+        <p class="hero-description">From quick lunch breaks to late-night cravings, find something delicious around every corner.</p>
+        <div class="hero-actions">
+          <a class="dark-button" href="#dishes">See the menu <span>→</span></a>
+          <span class="delivery-time">◷ &nbsp; 25–35 min delivery</span>
+        </div>
+        <div class="hero-footnote"><span class="dot"></span> Freshly made when you order</div>
+      </div>
+      <div class="hero-art">
+        <div class="yellow-disc"></div>
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=85" alt="Juicy burger and fries">
+        <div class="round-sticker">MADE<br>FRESH<br>FOR YOU</div>
+        <div class="hero-caption">THE CLASSIC<br><b>BURGER</b></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Highlights">
+      <span>BIG FLAVOUR</span><b>✳</b><span>FRESH INGREDIENTS</span><b>✳</b><span>HAPPY BELLIES</span><b>✳</b><span>GOOD TIMES</span>
+    </section>
+
+    <section class="menu-area" id="dishes">
+      <div class="menu-intro">
+        <p class="kicker">THE GOOD STUFF</p>
+        <h2>What sounds<br>good today<span>?</span></h2>
+        <p>Pick a favourite. We’ll get it ready.</p>
+        <div class="menu-note">OUR MENU <span>01 — 04</span></div>
+      </div>
+
+      <div class="dish-list">
+        <article class="dish">
+          <div class="dish-number">01</div>
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58bd?auto=format&fit=crop&w=400&q=80" alt="Street style burger">
+          <div class="dish-details"><h3>Street Stack Burger</h3><p>Grilled patty, crunchy lettuce, house sauce</p><span class="tag">BESTSELLER</span></div>
+          <strong class="price">₹159</strong>
+          <button class="plus-button" data-name="Street Stack Burger" data-price="159" aria-label="Add Street Stack Burger">+</button>
+        </article>
+        <article class="dish">
+          <div class="dish-number">02</div>
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=400&q=80" alt="Cheese pizza">
+          <div class="dish-details"><h3>Cheese Burst Pizza</h3><p>Melty cheese, tomato, herbs, crispy base</p><span class="tag">CHEESY PICK</span></div>
+          <strong class="price">₹229</strong>
+          <button class="plus-button" data-name="Cheese Burst Pizza" data-price="229" aria-label="Add Cheese Burst Pizza">+</button>
+        </article>
+        <article class="dish">
+          <div class="dish-number">03</div>
+          <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=400&q=80" alt="Noodle bowl">
+          <div class="dish-details"><h3>Chilli Garlic Noodles</h3><p>Wok-tossed noodles with fresh vegetables</p><span class="tag">SPICY FAVOURITE</span></div>
+          <strong class="price">₹169</strong>
+          <button class="plus-button" data-name="Chilli Garlic Noodles" data-price="169" aria-label="Add Chilli Garlic Noodles">+</button>
+        </article>
+        <article class="dish">
+          <div class="dish-number">04</div>
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=400&q=80" alt="Fresh veggie pizza">
+          <div class="dish-details"><h3>Garden Veggie Pizza</h3><p>Peppers, olives, onion and mozzarella</p><span class="tag">VEG FAVOURITE</span></div>
+          <strong class="price">₹219</strong>
+          <button class="plus-button" data-name="Garden Veggie Pizza" data-price="219" aria-label="Add Garden Veggie Pizza">+</button>
+        </article>
+        <div class="cart-strip">
+          <div><span class="cart-label">YOUR BAG</span><strong id="cart-summary">No items added yet</strong></div>
+          <div class="cart-total" id="cart-total">₹0</div>
+          <a href="#order" class="cart-link">View order ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Friends sharing a meal">
+        <span>GOOD FOOD<br>BRINGS US<br>TOGETHER.</span>
+      </div>
+      <div class="story-copy">
+        <p class="kicker">A LITTLE ABOUT US</p>
+        <h2>Made for the<br>love of <em>food.</em></h2>
+        <p>BiteStreet is a online food delivery service that makes it easy to order your favourite meals from local restaurants.</p>
+        <a href="#dishes" class="text-link">Find your next favourite ↗</a>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div><p class="kicker">READY WHEN YOU ARE</p><h2>Hungry? Let's fix that.</h2></div>
+      <a class="dark-button" href="#dishes">Add something tasty ↑</a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">B.</span> bite<span>street</span></a>
+    <p>Good food for good days.</p>
+    <p class="footer-small">© 2026 BiteStreet · All rights reserved</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
